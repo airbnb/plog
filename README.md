@@ -1,4 +1,3 @@
-[![Build Status](https://travis-ci.org/airbnb/plog.png?branch=master)](https://travis-ci.org/airbnb/plog)
 [![Download](https://api.bintray.com/packages/airbnb/jars/plog/images/download.png)](https://bintray.com/airbnb/jars/plog/_latestVersion)
 
 # plog
